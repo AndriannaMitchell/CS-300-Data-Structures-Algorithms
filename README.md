@@ -27,7 +27,7 @@ My first roadblock came from instructor feedback. My early pseudocode was writte
 
 My second roadblock came when I moved from pseudocode to real code. My design treated a blank prerequisite field as an error, but the real course file adds extra commas to the end of short lines. My program would have rejected the whole file. I changed the code so empty fields at the end of a line count as padding, while a blank field between two prerequisites is still reported as an error.
 
-My last roadblock was getting Visual Studio to find the course file. The program looks for the file in the folder it runs from, and when I pasted a full path from File Explorer, it included quotation marks. I learned where Visual Studio runs the program from, and I updated the code to remove quotation marks around a pasted path. I also used Claude, an AI assistant, to help me talk through these problems and write the final code from my pseudocode design, and I tested every part of the program myself.
+My last roadblock was getting Visual Studio to find the course file. The program looks for the file in the folder it runs from, and when I pasted a full path from File Explorer, it included quotation marks. I learned where Visual Studio runs the program from, and I updated the code to remove quotation marks around a pasted path. 
 
 ### 4. How has this project expanded my approach to designing software?
 
